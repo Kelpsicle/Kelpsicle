@@ -6,6 +6,6 @@
 <img src="https://pixelsafari.neocities.org/dividers/rainbowribbon2.gif"><img src="https://pixelsafari.neocities.org/dividers/rainbowribbon2.gif">
 
 <details>
-  <summary><img src="https://pixelsafari.neocities.org/favicon/object/toy/toy3.gif"> About Kelp</summary>Your hidden spoiler text goes here.
+  <summary><img src="https://pixelsafari.neocities.org/favicon/object/toy/toy3.gif"> About Kelp</summary> wip
 
 </details>
