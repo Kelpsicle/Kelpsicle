@@ -5,7 +5,21 @@
   <br>ponytown's rainbow skin (aka old user TECM)</a><br>
 <img src="https://pixelsafari.neocities.org/dividers/rainbowribbon2.gif"><img src="https://pixelsafari.neocities.org/dividers/rainbowribbon2.gif">
 
+<p align="center">
+
 <details>
   <summary><img src="https://pixelsafari.neocities.org/favicon/object/toy/toy3.gif"> About Kelp</summary> wip
+
+</details>
+<p align="center">
+
+<details>
+  <summary><img src="https://pixelsafari.neocities.org/favicon/object/toy/toy3.gif"> Interests</summary> wip
+
+</details>
+<p align="center">
+
+<details>
+  <summary><img src="https://pixelsafari.neocities.org/favicon/object/toy/toy3.gif"> Bounderies</summary> wip
 
 </details>
