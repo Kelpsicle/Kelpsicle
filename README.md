@@ -4,3 +4,8 @@
 <a href="https://github.com/pt-medals2">
   <br>ponytown's rainbow skin (aka old user TECM)</a><br>
 <img src="https://pixelsafari.neocities.org/dividers/rainbowribbon2.gif"><img src="https://pixelsafari.neocities.org/dividers/rainbowribbon2.gif">
+
+<details>
+  <summary><img src="https://pixelsafari.neocities.org/favicon/object/toy/toy3.gif"> About Kelp</summary>Your hidden spoiler text goes here.
+
+</details>
